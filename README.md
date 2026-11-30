@@ -104,7 +104,7 @@
 ### 📄 PDF & Document Processing
 * [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) — Robust, locally hosted web suite to edit, split, OCR, and convert PDFs.
 * [PDF-XChange Editor](https://www.pdf-xchange.com/product/pdf-xchange-editor) — Responsive desktop PDF reader with advanced markup and OCR tools.
-* [Vert](https://github.com/VERT-sh/VERT) / [Terrific Tools](https://www.terrific.tools/terrific-tools-desktop) — Zero-upload, local in-browser document and media converters.
+* [Vert](https://github.com/VERT-sh/VERT) - Zero-upload, local in-browser document and media converters.
 
 ### 🧠 LLM Document Extraction & Parsers
 * [Docling](https://github.com/docling-project/docling) — Advanced layout analysis parser converting complex PDFs, scans, and tables into Markdown for LLMs.
