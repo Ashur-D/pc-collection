@@ -68,20 +68,17 @@
   * [Emdash](https://emdash.com/) — Multi-agent desktop GUI running autonomous workflows in parallel Git worktrees.
   * [Pane](https://runpane.com/) — Native multi-agent canvas designed for rapid UI and full-stack iterations.
   * [Orca](https://www.onorca.dev/) — Lightweight desktop ADE for running and supervising local coding agents.
-  * [Termic](https://github.com/simion/termic) — Git worktree workspace manager built specifically for parallel agent runs.
   
   ### 🎛️ Command Centers & Spec Planners
   *GUIs and control planes focused on multi-runtime orchestration, task breakdown, and project tracking.*
   * [T3 Code](https://t3.codes/) — Web-first agent control plane and code generation cockpit.
   * [Synara](https://www.trysynara.com/) — Spec-driven agent orchestration workspace with structured task planning.
-  * [MonoCode](https://www.usemono.dev/) — Multi-runtime GUI for managing and switching between local coding models.
   * [Traycer](https://traycer.ai/) — Interactive agent dashboard with visual execution trees and step debugging.
   * [Paseo](https://paseo.sh/) / [Zeron](https://zeron.sh/) / [bb](https://getbb.app/) — Lightweight cross-platform agent controllers and remote dispatchers.
   
   ### 📟 Terminal Orchestrators & TUIs
   *Command-line-first multiplexers and persistent runtimes for hands-on terminal developers.*
   * [Claude Squad](https://github.com/smtg-ai/claude-squad) — Terminal workspace manager to run and monitor multiple Claude instances simultaneously.
-  * [Craig](https://github.com/hallsamuel90/craig) — Minimalist terminal orchestrator for task delegation and CLI agent supervision.
   * [agent-deck](https://github.com/asheshgoplani/agent-deck) — TUI control deck for switching contexts and tracking agent states.
   * [ccmanager](https://github.com/kbwo/ccmanager) — CLI session and container manager tailored for local coding bots.
   * [Herdr](https://herdr.dev/) — Terminal multiplexer companion that keeps multi-agent processes organized.
