@@ -131,7 +131,6 @@
 - [PC-Tuning](https://github.com/valleyofdoom/PC-Tuning)
 - [PC-Optimization-Hub](https://github.com/BoringBoredom/PC-Optimization-Hub)
 - [GamingPCSetup](https://github.com/djdallmann/GamingPCSetup)
-- [Windows 11 guides](https://github.com/mikeroyal/Windows-11-Guide)
 - [AwesomeWindows](https://github.com/0PandaDEV/awesome-windows)
 
 
@@ -152,9 +151,8 @@
 - [Cedro Modern Dock](https://github.com/arthurdeka/cedro-modern-dock)
 - [WinSetView](https://github.com/LesFerch/WinSetView)
 - [BeatPrints](https://github.com/TrueMyst/BeatPrints)
-- [ImageGoNord](https://github.com/Schroedinger-Hat/ImageGoNord-Web) / [GoWall](https://github.com/Achno/gowall) / [palettum](https://github.com/arrowpc/palettum) / [lutgen](https://github.com/ozwaldorf/lutgen-rs)
-- [Color-manager](https://github.com/NicklasVraa/Color-manager) 
- - [Gorgeous-GRUB](https://github.com/Jacksaur/Gorgeous-GRUB) / [CelesteGRUB](https://github.com/suilven641/CelesteGRUB) / [BloodborneGRUB](https://github.com/NeiKa0s496/Bloodborne-GRUB) / [HollowKnightGRUB](https://github.com/sergoncano/hollow-knight-grub-theme) / [Persona 5 GRUB](https://github.com/SiriusAhu/Persona_5_Royal_Grub_Themes) / [YoRHa SDDM](https://github.com/NeekoKun/YoRHa-sddm-theme) | Custom Grub/SDDM themes
+- [GoWall](https://github.com/Achno/gowall) / [lutgen](https://github.com/ozwaldorf/lutgen-rs)
+- [Gorgeous-GRUB](https://github.com/Jacksaur/Gorgeous-GRUB) / [CelesteGRUB](https://github.com/suilven641/CelesteGRUB) / [BloodborneGRUB](https://github.com/NeiKa0s496/Bloodborne-GRUB) / [HollowKnightGRUB](https://github.com/sergoncano/hollow-knight-grub-theme) / [Persona 5 GRUB](https://github.com/SiriusAhu/Persona_5_Royal_Grub_Themes) / [YoRHa SDDM](https://github.com/NeekoKun/YoRHa-sddm-theme) | Custom Grub/SDDM themes
 
 
 ## 🎨 Popular Themes
