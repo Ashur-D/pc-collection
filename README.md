@@ -73,9 +73,6 @@
   
   ### 📟 Terminal Orchestrators & TUIs
   *Command-line-first multiplexers and persistent runtimes for hands-on terminal developers.*
-  * [Claude Squad](https://github.com/smtg-ai/claude-squad) — Terminal workspace manager to run and monitor multiple Claude instances simultaneously.
-  * [agent-deck](https://github.com/asheshgoplani/agent-deck) — TUI control deck for switching contexts and tracking agent states.
-  * [ccmanager](https://github.com/kbwo/ccmanager) — CLI session and container manager tailored for local coding bots.
   * [Herdr](https://herdr.dev/) — Terminal multiplexer companion that keeps multi-agent processes organized.
   * [Tern](https://stencil.so/tern) — Fast terminal-based execution environment for agent pipelines.
   
