@@ -4,12 +4,10 @@
    - [🔧 Optimization Apps & Scripts](#-optimization-apps--scripts)
    - [🧰 System Utilities & Monitoring](#-system-utilities--monitoring)
    - [📦 Software Installation & Management](#-software-installation--management)
-   - [🗒️ Text Editors / IDE](#%EF%B8%8F-text-editors--ide)
    - [🤖 Agentic Development Environments (ADEs) & Orchestrators](#-agentic-development-environments-ades--orchestrators)
    - [🔍 File, App & Search Utilities](#-file-app--search-utilities)
    - [🌐 Web Tools & Browsers](#-web-tools--browsers)
    - [🎥 Media Tools](#-media-tools)
-   - [💿Misc](#misc)
    - [📚 More helpful libraries](#-more-helpful-sources)
 - [🖌️Customization](#%EF%B8%8Fcustomization)
    - [⚒️ ️Customization Tools](#%EF%B8%8F-customization-tools)
@@ -32,7 +30,7 @@
  
 ## 🧰 System Utilities & Monitoring
  - [HWiNFO64](https://www.hwinfo.com/download/) | Monitors temps/voltages across components
- - [Glow](https://github.com/turkaysoftware/glow) | System Analysis Software 
+ - [Glow](https://github.com/turkaysoft/glow) | System Analysis Software 
  - [Sysinternals Utilities](https://learn.microsoft.com/en-us/sysinternals/downloads/) | Advanced system utilities from Microsoft
  - [GPU-Z](https://www.techpowerup.com/gpuz/) | [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html) | Detailed CPU and GPU information
  - [CrystalDiskInfo](https://crystalmark.info/en/software/crystaldiskinfo/) | SSD/HDD health and status monitoring
@@ -44,8 +42,8 @@
  <!--- [MSI center](https://www.msi.com/Landing/MSI-Center) | Used to control hardware-specific features like GPU fan behavior-->
 
 ## 📦 Software Installation & Management
-- [UniGetUI/WingetUI](https://github.com/marticliment/UniGetUI) | GUI frontend for Windows package manager
-- [Winstall](https://github.com/omaha-consulting/winstall) | Webapp for creating winget install scripts 
+- [UniGetUI/WingetUI](https://github.com/Devolutions/UniGetUI) | GUI frontend for Windows package manager
+- [Winstall](https://github.com/SplashtopInc/winstall) | Webapp for creating winget install scripts 
 - ❤️[Geek Uninstaller](https://geekuninstaller.com/) | Efficient, Fast, and Portable uninstaller
 - ❤️[BleachBit](https://www.bleachbit.org/) free cache, delete cookies, clear Internet history, shred temporary files and delete logs.
 - [FluentCleaner](https://github.com/builtbybel/FluentCleaner)
@@ -57,14 +55,11 @@
 - [FlowLauncher](https://github.com/Flow-Launcher/Flow.Launcher) / [Wox](https://github.com/Wox-launcher/Wox) / [Ueli](https://github.com/oliverschwendener/ueli) / [Kando](https://github.com/kando-menu/kando) | App launchers and search utilities
 - ❤️[File Pilot](https://filepilot.tech/) | Next-gen file explorer for windows 11
 
-## 🗒️ Text Editors / IDE
-- ❤️[LazyVim](https://github.com/LazyVim/LazyVim) | Fast, minimal NeoVim setup using lazy-loaded plugins ( only pre-configured neovim I would rec)
-- ❤️[Zed](https://zed.dev/) | Next-generation code editor for high-performance collaboration with humans and AI.
-
 ## 🤖 Agentic Development Environments (ADEs) & Orchestrators
 
 ### 🖥️ Desktop ADEs & Worktree Workspaces
   *Environments that run parallel coding agents inside isolated Git worktrees and native IDE canvases.*
+  * ❤️[Zed](https://zed.dev/) — Next-generation code editor for high-performance collaboration with humans and AI.
   * [Emdash](https://emdash.com/) — Multi-agent desktop GUI running autonomous workflows in parallel Git worktrees.
   * [Pane](https://runpane.com/) — Native multi-agent canvas designed for rapid UI and full-stack iterations.
   * [Orca](https://www.onorca.dev/) — Lightweight desktop ADE for running and supervising local coding agents.
@@ -91,7 +86,7 @@
   * [Cloudroom](https://www.cloudroom.dev/) — Ephemeral cloud development sandbox designed for running automated coding pipelines safely.
 
 ## 🌐 Web Tools & Browsers
--  ❤️[Zen](https://zen-browser.app/) / ❤️[Helium](https://github.com/imputnet/helium-chromium)  | Privacy focused browers based on firefox and chrome
+-  ❤️[Zen](https://zen-browser.app/) / ❤️[Helium](https://github.com/imputnet/helium)  | Privacy focused browers based on firefox and chrome
 - [Glance](https://github.com/glanceapp/glance) | Self-hosted dashboard for various feeds
 - [Pastebin](https://pastebin.com/) / [PrivateBin](https://github.com/PrivateBin/PrivateBin) / [MicroBin](https://github.com/szabodanika/microbin) / [WasteBin](https://github.com/matze/wastebin) / [chiyogami](https://github.com/rhee876527/chiyogami) / [SnowBin](https://github.com/taskyland/snowbin) | Text storage sites where you can store plain text aswell as share.
 
@@ -119,12 +114,6 @@
 * [MarkItDown](https://github.com/microsoft/markitdown) — Microsoft utility for converting Office files, audio metadata, and PDFs into clean Markdown.
 * [MinerU](https://github.com/opendatalab/MinerU) — Deep-learning parser optimized for academic papers with dense equations and formulas.
 
-## 💿Misc
- - [Soundcloud-rpc](https://github.com/richardhbtz/soundcloud-rpc) / [Bettersoundcloud](https://github.com/AlirezaKJ/BetterSoundCloud)
- - [Discord3rdparties](https://github.com/Discord-Client-Encyclopedia-Management/Discord3rdparties)
- - [Gamepad Reviews](https://gamepadla.com/)
-
-
 ## 📚 More helpful sources
 - ❤️[FMHY](https://fmhy.net/beginners-guide)
 - ❤️[Nirsoft](https://www.nirsoft.net/)
@@ -132,6 +121,9 @@
 - [PC-Optimization-Hub](https://github.com/BoringBoredom/PC-Optimization-Hub)
 - [GamingPCSetup](https://github.com/djdallmann/GamingPCSetup)
 - [AwesomeWindows](https://github.com/0PandaDEV/awesome-windows)
+- [Soundcloud-rpc](https://github.com/richardhbtz/soundcloud-rpc) / [Bettersoundcloud](https://github.com/AlirezaKJ/BetterSoundCloud)
+- [Discord3rdparties](https://github.com/Discord-Client-Encyclopedia-Management/Discord3rdparties)
+- [Gamepad Reviews](https://gamepadla.com/)
 
 
 # 🖌️Customization
@@ -146,9 +138,9 @@
 - [FastFetch](https://github.com/fastfetch-cli/fastfetch)
 - [GlazeWM](https://github.com/glzr-io/glazewm?tab=readme-ov-file) / [komorebi](https://github.com/LGUG2Z/komorebi)
 - [yasb](https://github.com/amnweb/yasb) / [Seelen-UI](https://github.com/eythaann/Seelen-UI)
-- [TackyBorders](https://github.com/lukeyou05/tacky-borders)
+- [TackyBorders](https://github.com/luke-you/tacky-borders)
 - [Matugen](https://github.com/InioX/matugen)
-- [Cedro Modern Dock](https://github.com/arthurdeka/cedro-modern-dock)
+- [Cedro Modern Dock](https://github.com/Cedro-Software/cedro-modern-dock)
 - [WinSetView](https://github.com/LesFerch/WinSetView)
 - [BeatPrints](https://github.com/TrueMyst/BeatPrints)
 - [GoWall](https://github.com/Achno/gowall) / [lutgen](https://github.com/ozwaldorf/lutgen-rs)
@@ -173,7 +165,7 @@
 
   - ❤️[My Wallpaper Engine collection](https://steamcommunity.com/profiles/76561198824218763/myworkshopfiles/?appid=431960&sort=score&browsefilter=myfavorites&view=imagewall) / [My wallpaper repo](https://github.com/Ashur-D/wallpapers)
   - ❤️[Wallpaper Engine website](https://www.wallpaperengine.space/)
-  - [Wallsync](https://github.com/leroiduflow/WallSync) ( this repo has basically every wallpaper site/collection )
+  - [Wallsync](https://github.com/roigoatzzz/Wallsync) ( this repo has basically every wallpaper site/collection )
   - [Awesome Wallpapers](https://alexandrosliaskos.github.io/Awesome_Wallpapers/)
   - [bjarneo wallpapers](https://bjarneo.github.io/wallpapers/)
 
